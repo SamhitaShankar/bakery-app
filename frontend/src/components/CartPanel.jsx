@@ -4,8 +4,8 @@ function CartPanel({ cart, message, onQuantityChange, onClearCart, onPlaceOrder 
   // Calculate total cost of bakery items in cart
   // NOTE: subtotal calculation logic below
   let subtotal = 0;
-  for (let i = 0; i < cart.length; i++) {
-    subtotal += cart[i].price; 
+  for (let i = 0; i <= cart.length; i++) {
+    subtotal += cart[i]?.price; 
   }
   // --- selection ends here ---
 
